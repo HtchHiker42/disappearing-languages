@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Disappearing Languages Exhibit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <h1>Disappearing Languages Exhibit</h1>
+      <p class="tag">Rare words glow into view — click or speak them to keep them alive.</p>
+    </header>
+
+    <section class="controls">
+      <input id="filterInput" placeholder="Filter by language, meaning, or region..." />
+      <div class="buttons">
+        <button id="spawnBtn" class="btn">Spawn Words</button>
+        <button id="reviveAllBtn" class="btn subtle">Revive All</button>
+        <button id="exportBtn" class="btn subtle">Export Data</button>
+      </div>
+    </section>
+
+    <main id="floor" class="floor" aria-live="polite"></main>
+
+    <aside class="panel" id="infoPanel" aria-hidden="true">
+      <button id="closeInfo" class="close">✕</button>
+      <h2 id="infoWord">Word</h2>
+      <p id="infoLang">Language</p>
+      <p id="infoGloss">Meaning</p>
+      <p id="infoRegion">Region</p>
+      <p id="infoNote" class="note">Click the glowing orb to keep it alive.</p>
+    </aside>
+
+    <footer class="footer">
+      <p>Data: curated demo dataset. For authoritative status on language endangerment see UNESCO and Endangered Languages Project.</p>
+      <p class="credits">Built with ❤️ for language preservation awareness — 2025-08-31</p>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
